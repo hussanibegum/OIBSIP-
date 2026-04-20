@@ -1,0 +1,43 @@
+📊 What is Retail Data?
+
+Retail data includes all the records generated during the buying and selling of products. It helps businesses track what is sold, when, where, and to whom.
+
+📁 Common Fields in Retail Dataset
+
+A typical retail dataset may contain:
+
+Transaction ID – Unique ID for each purchase
+Customer ID – Unique ID for each customer
+Product Category – Type of product (e.g., Electronics, Clothing)
+Product Name – Name of the item
+Quantity – Number of items purchased
+Price per Unit – Cost of one item
+Total Amount – Quantity × Price
+Date of Purchase – When the transaction happened
+Payment Method – Cash, Card, UPI, etc.
+Store Location – Place of purchase
+Gender / Age – Customer demographics
+
+🧠 Applications of Retail Data
+Customer segmentation
+Sales forecasting
+Recommendation systems
+Fraud detection
+
+💡 Simple Example
+
+If a dataset shows:
+
+Quantity = 2
+Price per Unit = 500
+
+Then:
+👉 Total Amount = 2 × 500 = 1000
+
+✅ Conclusion
+
+Retail data is very important for businesses to:
+
+Understand customers
+Track sales
+Improve profits

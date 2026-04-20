@@ -1,0 +1,33 @@
+📊 What is Customer Segmentation?
+
+Customer segmentation means grouping customers based on:
+
+Behavior
+Demographics
+Spending habits
+Interests
+
+🎯 Why is it Important?
+Improves marketing strategies
+Increases customer satisfaction
+Boosts sales and revenue
+Helps in personalized recommendations
+
+🔍 How Customer Segmentation Works (Steps)
+1. Data Collection
+2. Data Preprocessing
+3. Apply Segmentation Algorithm
+
+🧠 Real-Life Applications
+E-commerce (Amazon, Flipkart)
+Banking (loan offers)
+Retail stores
+Marketing campaigns
+
+✅ Conclusion
+
+Customer segmentation helps businesses:
+
+Understand customers better
+Target the right audience
+Increase profit efficiently
